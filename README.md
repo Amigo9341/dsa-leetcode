@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Amigo9341/dsa-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Amigo9341/dsa-leetcode/tree/master/0493-reverse-pairs) |
 | [0665-non-decreasing-array](https://github.com/Amigo9341/dsa-leetcode/tree/master/0665-non-decreasing-array) |
+| [0704-binary-search](https://github.com/Amigo9341/dsa-leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Amigo9341/dsa-leetcode/tree/master/0724-find-pivot-index) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Amigo9341/dsa-leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Amigo9341/dsa-leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/Amigo9341/dsa-leetcode/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/Amigo9341/dsa-leetcode/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/Amigo9341/dsa-leetcode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
